@@ -1,0 +1,3 @@
+123|pass123|Juan|Perez|01/01/1990|juan@email.com|3001234567
+456|pass456|Maria|Gomez|15/05/1985|maria@email.com|3109876543
+1028484374|1234|andrey|trana|07/07/2020|gsdagsadgsa|1235435
